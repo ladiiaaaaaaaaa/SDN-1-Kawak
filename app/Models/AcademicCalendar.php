@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class AcademicCalendar extends Model
+{
+    protected $fillable = [
+        'title',
+        'date',
+        'type',
+        'description',
+        'academic_year',
+    ];
+
+    protected $casts = [
+        'date' => 'date',
+    ];
+}
